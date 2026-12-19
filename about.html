@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About Us — Balay ni Atong</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%276%27 fill=%27%231f2a4d%27/%3E%3Cpolygon points=%2720,5 35,20 20,35 5,20%27 fill=%27%23a63a2b%27/%3E%3Cpolygon points=%2720,12 28,20 20,28 12,20%27 fill=%27%23f1e6cf%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="">
+<div id="site-header"></div>
+<main id="main">
+  <div class="page-head"><div class="wrap"><h1>About us</h1></div></div>
+  <div class="wrap pdp about">
+    <div class="pdp-img"><img id="about-img" alt="Woven inabel pattern"></div>
+    <div class="prose">
+      <p class="eyebrow">Balay ni Atong</p>
+      <h2>A house for Ilocano weaving</h2>
+      <p>Balay ni Atong sells handwoven Ilocano textiles — <em>inabel</em> — and the home and clothing pieces made from them. Our cloth is woven on traditional wooden looms in the Ilocos Region.</p>
+      <p>We work with local weavers so that the craft remains a livelihood worth passing on. Each bed cover, blanket, scarf and napkin carries a pattern with a long history, and no two lengths are exactly alike.</p>
+      <p>Browse the shop, and if you are looking for something specific — a size, a colour, a pattern — <a href="contact.html">send us an inquiry</a>.</p>
+      <p class="muted"><small>Edit this page's wording in <code>about.html</code> so it reflects the business in your own words.</small></p>
+    </div>
+  </div>
+</main>
+<div id="site-footer"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/demo-data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/ui.js"></script>
+<script>BNA.mountChrome('about');BNA.$('#about-img').src=BNA.art('about us','wide');</script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balay ni Atong — Handwoven Ilocano Inabel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%276%27 fill=%27%231f2a4d%27/%3E%3Cpolygon points=%2720,5 35,20 20,35 5,20%27 fill=%27%23a63a2b%27/%3E%3Cpolygon points=%2720,12 28,20 20,28 12,20%27 fill=%27%23f1e6cf%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="">
+<div id="site-header"></div>
+<main id="main">
+  <section class="hero"><div class="wrap">
+    <div>
+      <p class="eyebrow">Woven in Ilocos</p>
+      <h1>Cloth with a <em>story</em> in every thread.</h1>
+      <p class="lead">Bed covers, blankets, scarves and home pieces of <strong>inabel</strong> — woven by hand on wooden looms by Ilocano weavers. Every purchase keeps a centuries-old tradition alive.</p>
+      <div class="cta-row"><a class="btn lg" href="shop.html">Shop the collection</a><a class="btn ghost lg" href="about.html">Our story</a></div>
+      <ul class="trust"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Live stock, always up to date</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Check out as a guest</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Track your order online</li></ul>
+    </div>
+    <div class="hero-art"><div id="hero-3d"></div></div>
+  </div></section>
+
+  <section class="block"><div class="wrap">
+    <div class="sec-head"><div><p class="eyebrow">Browse</p><h2>Shop by collection</h2></div><a href="shop.html" class="link-btn">View all products →</a></div>
+    <div class="tiles" id="tiles"></div>
+  </div></section>
+
+  <section class="block alt"><div class="wrap">
+    <div class="sec-head"><div><p class="eyebrow">Just woven</p><h2>New designs</h2></div><a href="shop.html" class="link-btn">See everything →</a></div>
+    <div class="grid" id="latest"><p class="muted">Loading…</p></div>
+  </div></section>
+
+  <section class="block"><div class="wrap story">
+    <img id="story-img" alt="Close-up of woven inabel cloth">
+    <div>
+      <p class="eyebrow">The tradition</p>
+      <h2>Inabel, the Ilocano way of weaving</h2>
+      <p>“Abel” means to weave in Ilocano. Each piece is made from cotton threads on a traditional wooden loom, pattern by pattern, by weavers whose families have worked the craft for generations.</p>
+      <p>Patterns such as <em>binakul</em>, <em>kusikos</em> and <em>inuritan</em> carry meanings of protection, family and the land. When you buy inabel, you are paying a weaver for their skill and helping the next generation choose to learn it.</p>
+      <a class="btn dark" href="about.html">Read more about us</a>
+    </div>
+  </div></section>
+
+  <section class="block alt"><div class="wrap">
+    <div class="sec-head"><h2>How it comes to you</h2></div>
+    <div class="steps">
+      <div class="step"><h3>Pick your design</h3><p class="muted">Browse by category. We show what is in stock right now, and what is sold out.</p></div>
+      <div class="step"><h3>Place your order</h3><p class="muted">Check out as a guest or with an account. We confirm availability and payment details with you by email.</p></div>
+      <div class="step"><h3>Delivered with care</h3><p class="muted">Your piece is packed and shipped, and you can follow its status from your account.</p></div>
+    </div>
+  </div></section>
+</main>
+<div id="site-footer"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/demo-data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/ui.js"></script>
+<script>BNA.mountChrome('home');</script>
+<script src="js/home.js"></script>
+</body>
+</html>

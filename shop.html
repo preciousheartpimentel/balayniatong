@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop — Balay ni Atong</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%276%27 fill=%27%231f2a4d%27/%3E%3Cpolygon points=%2720,5 35,20 20,35 5,20%27 fill=%27%23a63a2b%27/%3E%3Cpolygon points=%2720,12 28,20 20,28 12,20%27 fill=%27%23f1e6cf%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="">
+<div id="site-header"></div>
+<main id="main">
+  <div class="page-head"><div class="wrap"><p class="crumbs" id="crumbs"></p><h1 id="shop-title">All products</h1><p class="muted" id="shop-count"></p></div></div>
+
+  <div class="wrap shop-top">
+    <form class="shop-search" id="shop-search" role="search" onsubmit="return false">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 1 0-16 8 8 0 0 1 0 16zM21 21l-4.3-4.3"/></svg>
+      <input id="shop-q" type="search" placeholder="Search designs — try “binakul”, “blanket” or “scarf”" aria-label="Search designs" autocomplete="off">
+      <button type="button" id="shop-q-clear" aria-label="Clear search" hidden>×</button>
+    </form>
+    <nav class="cats-row" id="cats-row" aria-label="Collections"></nav>
+  </div>
+
+  <div class="wrap shop">
+    <aside class="filters" id="filters" aria-label="Filters"></aside>
+    <section aria-label="Products">
+      <div class="toolbar" id="toolbar">
+        <button type="button" class="btn ghost sm filter-btn" id="open-filters" aria-controls="filters" aria-expanded="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filters <b id="fcount" hidden>0</b></button>
+        <p class="res-count" id="res-count" aria-live="polite"></p>
+        <div class="tb-right">
+          <label class="sortl"><span class="sr">Sort by</span>
+            <select id="sort" class="inp" aria-label="Sort by"><option value="new">Newest first</option><option value="plow">Price: low to high</option><option value="phigh">Price: high to low</option><option value="name">Name A–Z</option><option value="best">Best selling</option></select></label>
+          <div class="viewtog" role="group" aria-label="Layout">
+            <button type="button" id="v-grid" aria-pressed="true" aria-label="Grid view"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></svg></button>
+            <button type="button" id="v-list" aria-pressed="false" aria-label="List view"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="chips" id="chips"></div>
+      <div class="grid" id="results"></div>
+      <div class="more-wrap" id="more" hidden><p class="muted" id="more-note"></p><button type="button" class="btn ghost">Show more</button></div>
+    </section>
+  </div>
+</main>
+<div class="fscrim" id="fscrim"></div>
+<div id="site-footer"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js"></script>
+<script src="js/demo-data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/ui.js"></script>
+<script>BNA.mountChrome('shop');</script>
+<script src="js/shop.js"></script>
+</body>
+</html>

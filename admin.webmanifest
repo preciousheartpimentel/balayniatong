@@ -1,0 +1,12 @@
+{
+  "id": "./admin.html",
+  "name": "Balay ni Atong Admin",
+  "short_name": "BNA Admin",
+  "description": "Inventory, orders, sales statistics and demand forecast for Balay ni Atong.",
+  "start_url": "./admin.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f0e7",
+  "theme_color": "#1f2a4d",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
