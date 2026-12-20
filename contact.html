@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inquiries — Balay ni Atong</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%276%27 fill=%27%231f2a4d%27/%3E%3Cpolygon points=%2720,5 35,20 20,35 5,20%27 fill=%27%23a63a2b%27/%3E%3Cpolygon points=%2720,12 28,20 20,28 12,20%27 fill=%27%23f1e6cf%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css?v=20261220">
+</head>
+<body class="">
+<div id="site-header"></div>
+<main id="main">
+  <div class="page-head"><div class="wrap"><h1>Inquiries</h1><p class="muted">Questions about a design, a custom order, or wholesale? Send us a message and we will reply by email.</p></div></div>
+  <div class="narrow" style="margin-top:2rem"><div class="panel">
+    <div id="c-msg"></div>
+    <form id="contact-form" novalidate>
+      <div class="row2"><div class="field"><label for="c-name">Name</label><input id="c-name" required maxlength="120" autocomplete="name"></div>
+      <div class="field"><label for="c-email">Email</label><input id="c-email" type="email" required autocomplete="email"></div></div>
+      <div class="field"><label for="c-phone">Phone <small>(optional)</small></label><input id="c-phone" type="tel" autocomplete="tel"></div>
+      <div class="field"><label for="c-text">Message</label><textarea id="c-text" rows="6" required maxlength="4000"></textarea></div>
+      <button class="btn" type="submit">Send message</button>
+    </form>
+  </div></div>
+</main>
+<div id="site-footer"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/config.js?v=20261220"></script>
+<script src="js/demo-data.js?v=20261220"></script>
+<script src="js/api.js?v=20261220"></script>
+<script src="js/ui.js?v=20261220"></script>
+<script>BNA.mountChrome('contact');</script>
+<script src="js/contact.js?v=20261220"></script>
+</body>
+</html>

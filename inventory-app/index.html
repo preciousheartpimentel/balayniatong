@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f2a4d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>Inventory — Balay ni Atong</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css?v=20261221">
+<link rel="stylesheet" href="../css/insights.css?v=20261221">
+<link rel="stylesheet" href="css/app.css?v=20261221">
+</head>
+<body class="admin">
+<div id="inventory-app"><p class="muted" style="padding:3rem;text-align:center">Loading…</p></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../js/config.js?v=20261221"></script>
+<script src="../js/demo-data.js?v=20261221"></script>
+<script src="../js/api.js?v=20261221"></script>
+<script src="../js/ui.js?v=20261221"></script>
+<script src="../js/insights.js?v=20261221"></script>
+<script src="js/app.js?v=20261221"></script>
+<script>
+if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(function (e) { console.warn("Inventory service worker failed", e); });
+</script>
+</body>
+</html>
